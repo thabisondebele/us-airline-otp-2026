@@ -1,0 +1,6 @@
+{
+  "name": "Folio — On-Time Performance & Delay Analysis Report",
+  "description": "Interactive U.S. BTS On-Time Performance (OTP) and delay analysis report featuring 10 responsive SVG charts, carrier and hub filters, scrollytelling delay causes, departure-vs-arrival OLS regression, 7 WCAG 2.2 AA themes, and CSV export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
