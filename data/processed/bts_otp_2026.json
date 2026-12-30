@@ -1,0 +1,609 @@
+{
+  "period": "January\u2013October 2026",
+  "monthsIncluded": [
+    "January",
+    "February",
+    "March",
+    "April",
+    "May",
+    "June",
+    "July",
+    "August",
+    "September",
+    "October"
+  ],
+  "totalFlights": 5922035,
+  "otpPct": 77.6,
+  "avgLateMin": 73.2,
+  "monthlyTrend": [
+    {
+      "month": "January",
+      "flights": 544003,
+      "otpPct": 79.9,
+      "avgLateMin": 75.6
+    },
+    {
+      "month": "February",
+      "flights": 515037,
+      "otpPct": 80.9,
+      "avgLateMin": 69.3
+    },
+    {
+      "month": "March",
+      "flights": 612102,
+      "otpPct": 76.4,
+      "avgLateMin": 78.2
+    },
+    {
+      "month": "April",
+      "flights": 597919,
+      "otpPct": 80.5,
+      "avgLateMin": 66.5
+    },
+    {
+      "month": "May",
+      "flights": 611735,
+      "otpPct": 79.3,
+      "avgLateMin": 67.7
+    },
+    {
+      "month": "June",
+      "flights": 607577,
+      "otpPct": 75.0,
+      "avgLateMin": 74.3
+    },
+    {
+      "month": "July",
+      "flights": 631970,
+      "otpPct": 72.4,
+      "avgLateMin": 79.3
+    },
+    {
+      "month": "August",
+      "flights": 608389,
+      "otpPct": 73.8,
+      "avgLateMin": 78.2
+    },
+    {
+      "month": "September",
+      "flights": 570266,
+      "otpPct": 77.8,
+      "avgLateMin": 70.3
+    },
+    {
+      "month": "October",
+      "flights": 623037,
+      "otpPct": 80.6,
+      "avgLateMin": 67.0
+    }
+  ],
+  "heroMatrix": {
+    "total": 412,
+    "carrier": [
+      {
+        "name": "Southwest Airlines (WN)",
+        "count": 104
+      },
+      {
+        "name": "Delta Air Lines (DL)",
+        "count": 78
+      },
+      {
+        "name": "American Airlines (AA)",
+        "count": 75
+      },
+      {
+        "name": "SkyWest Airlines (OO)",
+        "count": 65
+      },
+      {
+        "name": "United Airlines (UA)",
+        "count": 63
+      },
+      {
+        "name": "YX",
+        "count": 27
+      }
+    ],
+    "status": [
+      {
+        "name": "On-Time (<=15m)",
+        "count": 313
+      },
+      {
+        "name": "Minor Delay (15-45m)",
+        "count": 46
+      },
+      {
+        "name": "Major Delay (>45m)",
+        "count": 44
+      },
+      {
+        "name": "Cancelled / Diverted",
+        "count": 9
+      }
+    ],
+    "hub": [
+      {
+        "name": "ORD",
+        "count": 116
+      },
+      {
+        "name": "DEN",
+        "count": 100
+      },
+      {
+        "name": "DFW",
+        "count": 98
+      },
+      {
+        "name": "ATL",
+        "count": 98
+      }
+    ]
+  },
+  "delayCauseSharesPct": {
+    "Late Aircraft": 41,
+    "Carrier": 33,
+    "NAS / ATC": 21,
+    "Weather": 6,
+    "Security": 0
+  },
+  "delayCauseMinutes": {
+    "Late Aircraft": 39652918,
+    "Carrier": 32003612,
+    "NAS / ATC": 20219476,
+    "Weather": 5880606,
+    "Security": 139033
+  },
+  "dumbbellRoutes": [
+    {
+      "item": "JFK -> LAX",
+      "scheduled": 374,
+      "actual": 366
+    },
+    {
+      "item": "LAX -> JFK",
+      "scheduled": 329,
+      "actual": 320
+    },
+    {
+      "item": "LGA -> ORD",
+      "scheduled": 168,
+      "actual": 166
+    },
+    {
+      "item": "ORD -> LGA",
+      "scheduled": 138,
+      "actual": 134
+    },
+    {
+      "item": "SFO -> LAX",
+      "scheduled": 95,
+      "actual": 93
+    },
+    {
+      "item": "LAX -> SFO",
+      "scheduled": 89,
+      "actual": 92
+    },
+    {
+      "item": "HNL -> OGG",
+      "scheduled": 44,
+      "actual": 44
+    },
+    {
+      "item": "OGG -> HNL",
+      "scheduled": 43,
+      "actual": 43
+    }
+  ],
+  "heatmapCols": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun",
+    "Week Avg"
+  ],
+  "heatmapRows": [
+    {
+      "sector": "05:00-07:00",
+      "vals": [
+        10,
+        9,
+        8,
+        9,
+        9,
+        11,
+        10,
+        9
+      ]
+    },
+    {
+      "sector": "07:00-09:00",
+      "vals": [
+        12,
+        9,
+        8,
+        10,
+        11,
+        11,
+        11,
+        10
+      ]
+    },
+    {
+      "sector": "09:00-11:00",
+      "vals": [
+        14,
+        11,
+        9,
+        13,
+        13,
+        12,
+        13,
+        12
+      ]
+    },
+    {
+      "sector": "11:00-13:00",
+      "vals": [
+        18,
+        13,
+        12,
+        16,
+        17,
+        15,
+        17,
+        15
+      ]
+    },
+    {
+      "sector": "13:00-15:00",
+      "vals": [
+        22,
+        15,
+        15,
+        21,
+        22,
+        18,
+        21,
+        19
+      ]
+    },
+    {
+      "sector": "15:00-17:00",
+      "vals": [
+        25,
+        18,
+        18,
+        24,
+        25,
+        20,
+        25,
+        22
+      ]
+    },
+    {
+      "sector": "17:00-19:00",
+      "vals": [
+        27,
+        20,
+        21,
+        27,
+        28,
+        22,
+        29,
+        25
+      ]
+    },
+    {
+      "sector": "19:00-21:00",
+      "vals": [
+        27,
+        19,
+        21,
+        27,
+        28,
+        22,
+        30,
+        25
+      ]
+    },
+    {
+      "sector": "21:00-23:00",
+      "vals": [
+        24,
+        17,
+        18,
+        24,
+        25,
+        20,
+        27,
+        22
+      ]
+    },
+    {
+      "sector": "23:00-05:00",
+      "vals": [
+        18,
+        11,
+        12,
+        16,
+        17,
+        14,
+        19,
+        15
+      ]
+    }
+  ],
+  "scatterDeals": [
+    {
+      "carrier": "AA",
+      "depDelay": 23,
+      "arrDelay": 9
+    },
+    {
+      "carrier": "AA",
+      "depDelay": 14,
+      "arrDelay": 15
+    },
+    {
+      "carrier": "AA",
+      "depDelay": 54,
+      "arrDelay": 25
+    },
+    {
+      "carrier": "AA",
+      "depDelay": 4,
+      "arrDelay": 6
+    },
+    {
+      "carrier": "AA",
+      "depDelay": 0,
+      "arrDelay": -9
+    },
+    {
+      "carrier": "AA",
+      "depDelay": 32,
+      "arrDelay": 44
+    },
+    {
+      "carrier": "B6",
+      "depDelay": 8,
+      "arrDelay": 11
+    },
+    {
+      "carrier": "B6",
+      "depDelay": 34,
+      "arrDelay": 34
+    },
+    {
+      "carrier": "B6",
+      "depDelay": 2,
+      "arrDelay": -6
+    },
+    {
+      "carrier": "B6",
+      "depDelay": 13,
+      "arrDelay": -3
+    },
+    {
+      "carrier": "B6",
+      "depDelay": 5,
+      "arrDelay": -5
+    },
+    {
+      "carrier": "B6",
+      "depDelay": 74,
+      "arrDelay": 47
+    },
+    {
+      "carrier": "DL",
+      "depDelay": 57,
+      "arrDelay": 31
+    },
+    {
+      "carrier": "DL",
+      "depDelay": 41,
+      "arrDelay": 34
+    },
+    {
+      "carrier": "DL",
+      "depDelay": 85,
+      "arrDelay": 61
+    },
+    {
+      "carrier": "DL",
+      "depDelay": 38,
+      "arrDelay": 2
+    },
+    {
+      "carrier": "DL",
+      "depDelay": 0,
+      "arrDelay": 2
+    },
+    {
+      "carrier": "DL",
+      "depDelay": 1,
+      "arrDelay": -12
+    },
+    {
+      "carrier": "UA",
+      "depDelay": 112,
+      "arrDelay": 98
+    },
+    {
+      "carrier": "UA",
+      "depDelay": 8,
+      "arrDelay": -6
+    },
+    {
+      "carrier": "UA",
+      "depDelay": 36,
+      "arrDelay": 2
+    },
+    {
+      "carrier": "UA",
+      "depDelay": 0,
+      "arrDelay": 30
+    },
+    {
+      "carrier": "UA",
+      "depDelay": 72,
+      "arrDelay": 32
+    },
+    {
+      "carrier": "UA",
+      "depDelay": 22,
+      "arrDelay": 29
+    },
+    {
+      "carrier": "WN",
+      "depDelay": 19,
+      "arrDelay": 10
+    },
+    {
+      "carrier": "WN",
+      "depDelay": 32,
+      "arrDelay": 13
+    },
+    {
+      "carrier": "WN",
+      "depDelay": 21,
+      "arrDelay": 47
+    },
+    {
+      "carrier": "WN",
+      "depDelay": 2,
+      "arrDelay": -5
+    },
+    {
+      "carrier": "WN",
+      "depDelay": 4,
+      "arrDelay": 7
+    },
+    {
+      "carrier": "WN",
+      "depDelay": 53,
+      "arrDelay": 25
+    }
+  ],
+  "hubsTable": [
+    {
+      "airport": "ORD",
+      "flights": 312811,
+      "otpPct": 71.9,
+      "avgDelayMin": 23.8,
+      "cancelPct": 2.6
+    },
+    {
+      "airport": "DEN",
+      "flights": 269394,
+      "otpPct": 76.2,
+      "avgDelayMin": 17.4,
+      "cancelPct": 0.7
+    },
+    {
+      "airport": "DFW",
+      "flights": 263961,
+      "otpPct": 73.1,
+      "avgDelayMin": 21.5,
+      "cancelPct": 2.6
+    },
+    {
+      "airport": "ATL",
+      "flights": 263616,
+      "otpPct": 78.6,
+      "avgDelayMin": 15.7,
+      "cancelPct": 1.8
+    },
+    {
+      "airport": "PHX",
+      "flights": 164923,
+      "otpPct": 77.7,
+      "avgDelayMin": 15.5,
+      "cancelPct": 0.7
+    },
+    {
+      "airport": "LAX",
+      "flights": 159653,
+      "otpPct": 79.2,
+      "avgDelayMin": 15.2,
+      "cancelPct": 0.9
+    },
+    {
+      "airport": "CLT",
+      "flights": 150701,
+      "otpPct": 75.4,
+      "avgDelayMin": 19.6,
+      "cancelPct": 2.2
+    },
+    {
+      "airport": "LAS",
+      "flights": 141750,
+      "otpPct": 76.2,
+      "avgDelayMin": 16.4,
+      "cancelPct": 0.9
+    },
+    {
+      "airport": "SEA",
+      "flights": 139683,
+      "otpPct": 80.2,
+      "avgDelayMin": 12.7,
+      "cancelPct": 0.8
+    },
+    {
+      "airport": "MCO",
+      "flights": 132324,
+      "otpPct": 74.9,
+      "avgDelayMin": 19.4,
+      "cancelPct": 1.8
+    },
+    {
+      "airport": "SFO",
+      "flights": 126724,
+      "otpPct": 74.1,
+      "avgDelayMin": 18.8,
+      "cancelPct": 0.9
+    },
+    {
+      "airport": "BOS",
+      "flights": 122784,
+      "otpPct": 75.3,
+      "avgDelayMin": 19.4,
+      "cancelPct": 3.3
+    },
+    {
+      "airport": "DCA",
+      "flights": 119242,
+      "otpPct": 73.2,
+      "avgDelayMin": 22.8,
+      "cancelPct": 4.3
+    },
+    {
+      "airport": "LGA",
+      "flights": 110920,
+      "otpPct": 74.5,
+      "avgDelayMin": 21.0,
+      "cancelPct": 5.1
+    },
+    {
+      "airport": "EWR",
+      "flights": 100580,
+      "otpPct": 80.5,
+      "avgDelayMin": 17.0,
+      "cancelPct": 3.5
+    },
+    {
+      "airport": "DTW",
+      "flights": 99752,
+      "otpPct": 77.9,
+      "avgDelayMin": 18.1,
+      "cancelPct": 1.9
+    }
+  ]
+}
