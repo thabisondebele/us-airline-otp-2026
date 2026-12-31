@@ -56,30 +56,41 @@ us-airline-otp-2026/
 ├── index.html                   # Complete interactive dashboard
 ├── .gitignore
 └── README.md
+```
 
-How to Reproduce Locally
-Clone the repository
+---
 
-Bash
-git clone [https://github.com/thabisondebele/us-airline-otp-2026.git](https://github.com/thabisondebele/us-airline-otp-2026.git)
-cd us-airline-otp-2026
-Download the raw data
+## How to Reproduce Locally
 
-Grab monthly pre-zipped CSVs from BTS TranStats (Jan–Oct 2026; Nov–Dec 2026 are pending BTS's 2–3 month reporting lag).
+1. **Clone the repository**
+   ```bash
+   git clone [https://github.com/thabisondebele/us-airline-otp-2026.git](https://github.com/thabisondebele/us-airline-otp-2026.git)
+   cd us-airline-otp-2026
+   ```
 
-Extract and rename them in ISO format inside data/raw/ (bts_otp_2026-01.csv, bts_otp_2026-02.csv, ..., bts_otp_2026-10.csv).
+2. **Download the raw data**
+   - Grab monthly pre-zipped CSVs from [BTS TranStats](https://www.transtats.bts.gov/PREZIP/) (Jan–Oct 2026; Nov–Dec 2026 are pending BTS's 2–3 month reporting lag).
+   - Extract and rename them in ISO format inside `data/raw/` (`bts_otp_2026-01.csv`, `bts_otp_2026-02.csv`, ..., `bts_otp_2026-10.csv`).
 
-Run the aggregation script
+3. **Run the aggregation script**
+   ```bash
+   python scripts/build_otp_data.py
+   ```
+   This outputs `data/processed/bts_otp_2026.json` automatically for whichever monthly files are present in `data/raw/`.
 
-Bash
-python scripts/build_otp_data.py
-This outputs data/processed/bts_otp_2026.json automatically for whichever monthly files are present in data/raw/.
+4. **Open the dashboard**
+   - Open `index.html` directly in any browser (or serve it locally via VS Code Live Server / Vite).
 
-Open the dashboard
+---
 
-Open index.html directly in any browser (or serve it locally via VS Code Live Server / Vite).
+## Data Notes
 
-Data Notes
-Raw monthly BTS CSVs are excluded via .gitignore because individual files exceed GitHub's 100 MB limit.
+- Raw monthly BTS CSVs are excluded via `.gitignore` because individual files exceed GitHub's 100 MB limit.
+- **October 2026 snapshot check:** 623,037 flights · 80.6% OTP (`<=15 min`) · 67.0 min average delay across late arrivals (`>=15 min`).
 
-October 2026 snapshot check: 623,037 flights · 80.6% OTP (<=15 min) · 67.0 min average delay across late arrivals (>=15 min).
+---
+
+## Credits & Attribution
+
+- **Data Source:** [U.S. Bureau of Transportation Statistics (BTS) TranStats](https://www.transtats.bts.gov/PREZIP/)
+- **UI Template Inspiration:** Adapted from the [Google AI Studio Interactive Data Dashboard](https://aistudio.google.com/apps/bundled/interactive-data-dashboard) template, customized with real BTS data, editorial storytelling, visual fixes, and WCAG 2.2 AA theming.
