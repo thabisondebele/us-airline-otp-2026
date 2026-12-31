@@ -21,14 +21,14 @@ Raw BTS monthly CSVs are 150–250 MB each (~2 GB across 10 months), which is fa
 
 | Section | Visualization | What It Shows |
 | :--- | :--- | :--- |
-| **01 — Overview** | Unit Matrix Chart | 412 proportionally sampled flights grouped by **Carrier**, **Delay Status** (On-Time, Minor 15–45m, Major >45m, Cancelled/Diverted), and **Origin Hub** |
+| **01 — Overview** | Unit Matrix Chart | Scaled grid (1 square ≈ 14,400 domestic flights) grouped by **Carrier**, **Delay Status** (On-Time, Minor 15–45m, Major >45m, Cancelled/Diverted), and **Origin Hub** |
 | **02 — Delay Causes** | 100% Stacked Bar & Table | Proportional share of total delay minutes across the 5 BTS causes: **Late Aircraft**, **Carrier**, **NAS / ATC**, **Weather**, and **Security** |
 | **03 — Block Times** | Animated Dumbbell Chart | Scheduled (`CRSElapsedTime`) vs. actual (`ActualElapsedTime`) block time in minutes across the top 8 domestic trunk routes |
 | **04 — Punctuality Split** | Rotated-Numeral KPI Bars | Regional hub breakdown comparing On-Time (`<=15 min`), Delayed (`>15 min`), and Cancelled/Diverted flights |
 | **05 — OTP Trend** | Scroll-Drawn Timeline | 10-month On-Time Arrival % trajectory (January–October 2026) paired with interactive operational disruption milestones |
-| **06 — Delay Volume** | Scrollytelling Stacked Columns | Delay minutes breakdown with toggleable series chips and Absolute vs. Share-of-Total modes |
-| **07 — Delay Heatmap** | 10×8 Matrix Heatmap | Average arrival delay minutes by **departure time block** (`05:00`–`05:00`) × **day of week** + weekly average, with sorting and a threshold slider |
-| **08 — Haul & SLA** | 10×10 Waffle & Likert Bars | Flight outcome split per 100 departures and operational SLA sentiment distribution |
+| **06 — Average Monthly Delay Minutes by Year** | Scrollytelling Stacked Columns | 2019–2025 historical annual averages with 2026e estimate, toggleable series chips (Late Aircraft, Carrier, NAS / ATC, Weather), and Absolute vs. Share-of-Total modes |
+| **07 — Delay Heatmap** | Matrix Heatmap | Average arrival delay minutes by **departure time block** (`05:00`–`05:00`) × **day of week** + weekly average, with sorting and a threshold slider |
+| **08 — Haul & SLA** | Waffle & Likert Bars | Flight outcome split per 100 departures by haul length and operational SLA sentiment distribution |
 | **09 — Propagation** | Scatter Plot & Live OLS | Departure delay vs. arrival delay across 30 sampled flights with real-time OLS regression slope and $R^2$ recalculation |
 | **10 — Hub Index** | Searchable Table & CSV Export | Top 16 U.S. hubs with inline bar meters (OTP %, Avg Delay, Cancellations), sparklines, live search/filter, and one-click CSV download |
 
