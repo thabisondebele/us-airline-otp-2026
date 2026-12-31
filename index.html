@@ -473,8 +473,24 @@
       color: var(--white);
     }
     .logotype--footer {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 4px;
+      white-space: normal;
+      line-height: 1.25;
       font-size: 15px;
       color: var(--ink);
+      max-width: 100%;
+    }
+    .logotype--footer .logotype-brand {
+      font-size: 16px;
+      line-height: 1.2;
+    }
+    .logotype--footer .logotype-title {
+      font-size: 12.5px;
+      line-height: 1.35;
+      color: var(--ink-2);
     }
 
     /* Header Band */
@@ -2036,6 +2052,7 @@
       display: flex;
       flex-direction: column;
       gap: var(--s-2);
+      min-width: 0;
       font-size: var(--t-label);
       line-height: 1.45;
       color: var(--ink-2);
@@ -2455,7 +2472,7 @@
 
           <div class="hero-left">
             <div>
-              <p class="kicker">01 — Overview · January–October 2026</p>
+              <p class="kicker">01 — Overview</p>
               <h1 class="headline-display" id="h01" tabindex="-1">
                 <span class="line"><span class="line-inner">U.S. domestic</span></span>
                 <span class="line"><span class="line-inner">on-time performance</span></span>
@@ -2464,7 +2481,7 @@
             </div>
             <hr class="rule-strong" style="margin:0;">
             <p class="lede">
-              Aggregated from U.S. Bureau of Transportation Statistics (BTS) Reporting Carrier On-Time Performance filings for January–October 2026 (10 months) across 5,922,035 domestic flights—77.6% arriving on time (≤15 min) and 73.2 min average delay across late arrivals (≥15 min)—profiling top carriers Southwest (WN), Delta (DL), American (AA), SkyWest (OO), United (UA) and YX alongside 16 major U.S. hub airports.
+              Every day, tens of thousands of flights crisscross the United States, and when one plane leaves late, the ripple effects can disrupt an entire network. This report explores what keeps America’s skies moving, why delays happen, and which hubs and hours feel the squeeze most. Using ten months of U.S. Bureau of Transportation Statistics filings, we break down nearly six million domestic flights across major carriers and 16 of the nation’s busiest airports.
             </p>
           </div>
 
@@ -2482,23 +2499,22 @@
             <div id="cap01"></div>
           </div>
 
-          <div class="hero-kpi-strip" aria-label="Headline January–October 2026 BTS aviation metrics">
+          <div class="hero-kpi-strip" aria-label="Headline BTS aviation metrics">
             <div class="kpi-cell">
               <span class="kpi-num num" data-countup="5922035" data-decimals="0" aria-label="5,922,035">5,922,035</span>
-              <span class="kpi-cap">total U.S. domestic flights reported in Jan–Oct 2026 (412 sampled live)</span>
+              <span class="kpi-cap">domestic flights tracked</span>
             </div>
             <div class="kpi-cell">
               <span class="kpi-num num" data-countup="16" data-decimals="0" aria-label="16">16</span>
-              <span class="kpi-cap">major U.S. hub airports indexed across Jan–Oct 2026 BTS filings</span>
+              <span class="kpi-cap">major U.S. hub airports analyzed</span>
             </div>
             <div class="kpi-cell">
               <span class="kpi-num num" aria-label="77.6%"><span data-countup="77.6" data-decimals="1">77.6</span>%</span>
-              <span class="kpi-cap">on-time arrival rate within 15 min of schedule (Jan–Oct 2026)</span>
+              <span class="kpi-cap">arrived within 15 min of schedule</span>
             </div>
             <div class="kpi-cell">
               <span class="kpi-num num" aria-label="73.2 min"><span data-countup="73.2" data-decimals="1">73.2</span> min</span>
-              <span class="kpi-cap">average arrival delay across late arrivals (≥15 min, Jan–Oct 2026)</span>
-              <span class="kpi-delta num">Jan–Oct 2026 BTS</span>
+              <span class="kpi-cap">average delay on late arrivals (≥15 min)</span>
             </div>
           </div>
 
@@ -2531,12 +2547,12 @@
             <hr class="rule-strong">
             <div class="body-cols">
               <div>
-                <p>Across January–October 2026’s 97,895,645 total attributed BTS delay minutes, propagating late-arriving aircraft account for 41 % (39,652,918 min), followed by carrier-controlled maintenance and crew factors at 33 % (32,003,612 min).</p>
-                <p>National Aviation System (NAS / ATC) traffic and airspace flows represent 21 % (20,219,476 min), while extreme weather accounts for 6 % (5,880,606 min) and security disruptions remain near zero at 0 % (139,033 min).</p>
+                <p>When a flight arrives late, weather usually gets the blame, but the data tells a different story. Nearly three out of every four delay minutes come from cascading late aircraft (41%) and carrier-controlled issues like maintenance or crew scheduling (33%).</p>
+                <p>Airspace congestion and air traffic control account for another 21% of total delay time. Extreme weather represents just 6%, while security disruptions account for less than 1%.</p>
               </div>
               <div>
-                <p>The sortable top-four hub table cross-filters with Section 01: hovering or focusing ORD, DEN, DFW, or ATL highlights matching origin flights in the overview unit matrix when grouped by Origin Hub.</p>
-                <p>Among the four busiest hubs across January–October 2026, Chicago O’Hare (ORD) logged the highest average arrival delay at 23.8 minutes (71.9 % OTP), whereas Atlanta (ATL) led punctuality at 15.7 minutes average delay (78.6 % OTP).</p>
+                <p>Those pressures don’t hit every airport equally. Among the four busiest hubs, Chicago O’Hare (ORD) sees the longest average delays at 23.8 minutes, reflecting tight runway capacity and Midwest weather swings.</p>
+                <p>Atlanta (ATL) leads the group in punctuality at 15.7 minutes average delay (78.6% on-time). Hover over any hub row below to highlight its flights in the opening overview.</p>
               </div>
             </div>
           </div>
@@ -2558,12 +2574,10 @@
             <hr class="rule-strong">
             <div class="body-cols">
               <div>
-                <p>Block time measures gate-to-gate duration from pushback (OFF-blocks) to arrival gate parking (ON-blocks). Comparing scheduled block time (hollow rings) against January–October 2026 actual elapsed minutes (filled dots) reveals where schedule padding absorbs congestion and where corridors overrun.</p>
-                <p>High-density transcontinental and hub-to-hub routes such as LAX → JFK (−9 min, 329 vs. 320 min), JFK → LAX (−8 min, 374 vs. 366 min), and ORD → LGA (−4 min, 138 vs. 134 min) consistently beat padded 10-month schedules.</p>
+                <p>Airlines build extra cushion, known as schedule padding, into published flight times to absorb taxi queues, headwinds, and busy airspace. Comparing scheduled block times against actual gate-to-gate duration shows where carriers have room to breathe and where routes consistently run tight.</p>
               </div>
               <div>
-                <p>Only LAX → SFO (+3 min, 89 vs. 92 min) overran filed block time amid Bay Area arrival spacing, while inter-island Hawaii hops HNL → OGG (44 vs. 44 min) and OGG → HNL (43 vs. 43 min) matched scheduled block time to the minute.</p>
-                <p>Use the sort buttons opposite to reorder all eight January–October 2026 corridors by actual duration, padding/variance, or published schedule—both in SVG and in the paired HTML data table.</p>
+                <p>When actual flying time matches or beats the published schedule, passengers make their connections even after a short pushback wait. Routes where actual time pushes past the estimate signal persistent congestion that schedule buffers alone cannot erase.</p>
               </div>
             </div>
           </div>
@@ -2598,12 +2612,10 @@
             <hr class="rule-strong" style="margin-top:0;">
             <div class="body-cols">
               <div>
-                <p>Punctuality varies sharply across U.S. operational regions. Selecting any hub region dynamically updates the rolling rotated percentage numerals, bar heights, and synchronized headline callout.</p>
-                <p>Across all 412 sampled domestic flights, 78 % arrived within 15 minutes of schedule, 20 % logged an arrival delay exceeding 15 minutes, and 2 % were cancelled or diverted to alternate airports.</p>
+                <p>Zooming out to the regional level reveals sharp contrasts in reliability. Across the full network, roughly four in five flights arrive within 15 minutes of schedule, one in five runs late, and just 2% are cancelled or diverted.</p>
               </div>
               <div>
-                <p>West Coast hubs (LAX, SFO, SEA) lead system punctuality at 84 % on-time with just 1 % cancellations, while East Coast hubs (JFK, BOS) drop to 72 % on-time amid tighter departure metering and coastal weather fronts.</p>
-                <p>Use Left and Right arrow keys to inspect exact flight counts and variance against the national All Hubs baseline on every bar.</p>
+                <p>West Coast hubs (LAX, SFO, SEA) set the pace at 84% on-time with minimal cancellations. East Coast airports (JFK, BOS) face heavier traffic and tighter departure metering, dropping to 72% on-time, a gap that travelers feel most during busy travel windows.</p>
               </div>
             </div>
             </div>
@@ -2639,7 +2651,7 @@
       <div class="spread-container">
         <div class="spread-grid">
           <div class="page-left">
-            <p class="kicker">05 — Monthly OTP trend · Jan–Oct 2026</p>
+            <p class="kicker">05 — Monthly OTP trend</p>
             <h2 class="headline-h2" id="h05" tabindex="-1">
               <span class="line"><span class="line-inner">Ten-month arrival</span></span>
               <span class="line"><span class="line-inner">punctuality and</span></span>
@@ -2648,12 +2660,11 @@
             <hr class="rule-strong">
             <div class="body-cols">
               <div>
-                <p>The scroll-drawn trajectory tracks monthly U.S. reporting-carrier On-Time Arrival performance across all ten months of January–October 2026 (5,922,035 flights, 77.6 % overall OTP). Punctuality opened at 79.9 % in January and peaked at 80.9 % in February before easing to 76.4 % during March spring-break peaks.</p>
-                <p>Summer traffic volume and convective storms pushed OTP down to 75.0 % in June and a 10-month trough of 72.4 % in July (631,970 flights, 79.3 min avg late delay), before rebounding cleanly through September (77.8 %) to 80.6 % in October (623,037 flights, 67.0 min avg late).</p>
+                <p>Airline reliability follows the calendar. Punctuality opened the year steady at 79.9%, peaked at 80.9% in February during quieter winter travel, and dipped briefly in March as spring-break volume surged.</p>
+                <p>Summer brought the toughest stretch: heavy passenger demand and afternoon thunderstorms pulled on-time rates down to a 72.4% low in July (79.3 minutes average delay on late flights). As summer crowds eased, performance rebounded cleanly to 80.6% in October.</p>
               </div>
               <div>
-                <p>Select any square milestone along the aligned January–October 2026 timeline—or navigate with Left and Right arrow keys—to inspect monthly flight totals, late-arrival severity, and seasonal drivers.</p>
-                <p>Each monthly card ties operational peaks and troughs directly to visible inflections in the 10-month BTS punctuality curve above.</p>
+                <p>Select any milestone along the timeline, or use the Left and Right arrow keys, to step through how monthly flight volume and seasonal disruptions shaped each swing.</p>
               </div>
             </div>
 
@@ -2661,7 +2672,7 @@
           </div>
 
           <div class="page-right">
-            <h3 class="h3-sub" style="font-size:15px;margin-bottom:var(--s-3);">Monthly U.S. domestic on-time arrival rate (%), January–October 2026</h3>
+            <h3 class="h3-sub" style="font-size:15px;margin-bottom:var(--s-3);">Monthly U.S. domestic on-time arrival rate (%)</h3>
             <div id="chart05a"></div>
             <div id="chart05b" class="timeline-axis-wrap"></div>
             <div id="cap05"></div>
@@ -2677,12 +2688,12 @@
           <div class="page-left">
             <p class="kicker">06 — System delay volume</p>
             <h2 class="headline-h2" id="h06" tabindex="-1">
-              <span class="line"><span class="line-inner">Monthly delay</span></span>
-              <span class="line"><span class="line-inner">minutes stacked by</span></span>
-              <span class="line"><span class="line-inner">BTS delay cause.</span></span>
+              <span class="line"><span class="line-inner">Average monthly</span></span>
+              <span class="line"><span class="line-inner">delay minutes</span></span>
+              <span class="line"><span class="line-inner">by year.</span></span>
             </h2>
             <hr class="rule-strong">
-            <p class="body-single">Scrollytelling steps trace average monthly U.S. domestic delay minutes (in thousands) from 1,380k min in 2019 through the 2025 peak of 1,815k min to 1,660k min projected for 2026e, segmented across the four primary BTS delay causes.</p>
+            <p class="body-single">Delay minutes add up quickly across a national network. This view breaks down how much time is lost to each major cause over time, making it easy to toggle individual drivers or switch between total minutes and percentage share.</p>
 
             <div class="scrolly-mobile-tabs">
               <div class="seg-group" role="group" aria-label="Delay volume narrative steps">
@@ -2696,17 +2707,17 @@
               <button type="button" class="scrolly-step is-active" data-step="0" aria-pressed="true">
                 <span class="micro-upper">Step 01 · Cascading propagation</span>
                 <span class="scrolly-step-title">Late Aircraft remains the largest multiplier</span>
-                <span class="scrolly-step-body">Isolating Late Aircraft delays highlights how a single morning bottleneck ripples across five to six daily aircraft legs—expanding from 390k min/month in 2021 to 670k min in 2025 before easing to 615k min in 2026e.</span>
+                <span class="scrolly-step-body">Because a single aircraft flies five to six legs a day, an early morning delay doesn’t stay isolated; it compounds down the schedule. That chain reaction makes late-arriving aircraft the single largest multiplier of system-wide delay time.</span>
               </button>
               <button type="button" class="scrolly-step" data-step="1" aria-pressed="false">
                 <span class="micro-upper">Step 02 · Airspace congestion</span>
                 <span class="scrolly-step-title">NAS / ATC volume rose sharply after 2022</span>
-                <span class="scrolly-step-body">Focusing on National Aviation System (NAS / ATC) delays tracks congestion climbing from 220k min in 2021 to 410k min in 2025 as Northeast and Florida corridors operated near controller staffing ceilings.</span>
+                <span class="scrolly-step-body">National Aviation System (NAS / ATC) delays climbed from 220k min in 2021 to 410k min in 2025 as Northeast and Florida corridors operated near controller staffing ceilings.</span>
               </button>
               <button type="button" class="scrolly-step" data-step="2" aria-pressed="false">
                 <span class="micro-upper">Step 03 · Full four-cause stack</span>
                 <span class="scrolly-step-title">2026e forecast trims total system delay</span>
-                <span class="scrolly-step-body">Restoring all four causes—Late Aircraft (615k), Carrier (490k), NAS / ATC (375k) and Weather (180k)—shows hatched 2026e projections easing 8.5 % from 2025 peak levels across 592,204 average monthly flights (5,922,035 Jan–Oct 2026).</span>
+                <span class="scrolly-step-body">Across all four causes (Late Aircraft 615k, Carrier 490k, NAS / ATC 375k, and Weather 180k), hatched 2026e projections ease 8.5 % from 2025 peak levels across roughly 592,000 average monthly flights.</span>
               </button>
             </div>
           </div>
@@ -2744,10 +2755,10 @@
               </div>
               <div class="body-cols">
                 <div>
-                  <p>This full-width 10×8 heatmap maps January–October 2026 average arrival delay minutes across ten BTS departure time blocks and all seven days of the week plus the weekly average. First-wave flights (05:00–07:00) average just 8–11 minutes (9 min weekly avg) while Tuesday (9–20 min) and Wednesday (8–21 min) remain the cleanest operating days.</p>
+                  <p>If you want the smoothest flight, book the earliest departure. First-wave flights between 05:00 and 07:00 average just 9 minutes of arrival delay across the week, because aircraft are already parked at the gate and airspace is wide open.</p>
                 </div>
                 <div>
-                  <p>Delays compound steadily through afternoon traffic waves, peaking between 17:00 and 21:00 on Sundays (29–30 min), Fridays (28 min), and Mondays/Thursdays (27 min, 25 min weekly avg). Sort any weekday column or drag the minute threshold slider to isolate congestion windows.</p>
+                  <p>By afternoon, small hiccups stack into traffic waves. Delays peak between 17:00 and 21:00, especially on Fridays (28 min) and Sundays (29–30 min), while Tuesdays and Wednesdays remain the calmest days to fly. Drag the slider below to highlight congestion windows.</p>
                 </div>
               </div>
             </div>
@@ -2784,7 +2795,7 @@
         <div class="spread-grid">
           <div class="page-left">
             <div class="controls-row">
-              <h3 class="h3-sub" style="font-size:15px;">Flights per 100 by arrival status (10×10 waffle)</h3>
+              <h3 class="h3-sub" style="font-size:15px;">Flights per 100 by arrival status</h3>
               <div class="seg-group" role="group" aria-label="Filter flight status waffle by haul distance">
                 <button type="button" class="seg-btn" data-waffle-seg="All" aria-pressed="true">All</button>
                 <button type="button" class="seg-btn" data-waffle-seg="Short-haul" aria-pressed="false">Short-haul</button>
@@ -2822,12 +2833,10 @@
             <hr class="rule-strong">
             <div class="body-cols">
               <div>
-                <p>The 10×10 waffle lattice translates per-100 flight outcomes into solid (On-Time ≤15 min), hatched (Delayed 15+ min), and outlined (Cancelled / Diverted) units. Across all U.S. domestic sectors, 78 in 100 arrive on time, 20 are delayed, and 2 do not complete as scheduled.</p>
-                <p>Short-haul flights (&lt;600 mi) achieve 82 % punctuality, whereas long-haul transcontinental sectors (&gt;1,500 mi) fall to 73 % due to en-route jet-stream headwinds and tighter widebody/transcon gate turns.</p>
+                <p>Trip distance shapes reliability too. On short-haul flights under 600 miles, 82% arrive on time. Long-haul routes over 1,500 miles drop to 73%, as longer flights face stronger jet-stream headwinds and tighter turnaround windows at major hubs.</p>
               </div>
               <div>
-                <p>Below the waffle, diverging Likert bars capture station-operations SLA assessments across five operational levers: weather recovery, turnaround time, gate availability, ATC routing, and crew readiness.</p>
-                <p>Crew reserve coverage (68 % net positive) and 45-minute turnarounds (60 %) score strongest, while peak ATC routing remains the widest vulnerability at 44 % net disagreement.</p>
+                <p>Behind the flight stats, operational readiness tells the other half of the story. Crew reserve coverage and 45-minute turnarounds score strongest on keeping schedules intact, while peak air traffic routing remains the widest pressure point across hub operations.</p>
               </div>
             </div>
             <div class="evidence-summary-strip" aria-label="Operational SLA summary ratios">
@@ -2863,12 +2872,10 @@
             <hr class="rule-strong">
             <div class="body-cols">
               <div>
-                <p>This scatter plot maps January–October 2026 BTS <code>DEP_DELAY</code> against <code>ARR_DELAY</code> across 30 sampled domestic flights spanning five reporting carriers. Across all active flights, each +1 min departure delay corresponds to ~<strong data-slope>0.7 min</strong> arrival delay (R² 0.66), while early arrivals down to −12 min show how en-route recovery and schedule padding absorb pushback holds.</p>
-                <p>Distinct geometric markers distinguish Delta (circles), American (squares), United (triangles), Southwest (diamonds) and JetBlue (hollow rings) without relying on colour alone.</p>
+                <p>A late pushback doesn’t always mean a late arrival. Across an illustrative sample of 30 flights, every extra minute of departure delay translates into roughly <strong data-slope>0.69 minutes</strong> at the arrival gate, meaning airlines routinely make up about 30% of lost time in the air through faster routing and padded schedules.</p>
               </div>
               <div>
-                <p>Toggle individual carriers or slide the minimum departure delay threshold opposite to isolate moderate and severe late departures. Filtered flights dim cleanly while the OLS pass-through slope and R² recalculate live.</p>
-                <p>Keyboard users can Tab directly into the plot canvas and step spatially across active flights with the arrow keys.</p>
+                <p>Toggle individual carriers or drag the minimum departure delay slider to focus on moderate and severe holds. The trend line and fit score recalculate live as you filter.</p>
               </div>
             </div>
             <div style="margin-top:var(--s-6);padding-top:var(--s-4);border-top:1px solid var(--rule);display:flex;gap:var(--s-6);flex-wrap:wrap;">
@@ -2925,10 +2932,10 @@
             <hr class="rule-strong">
             <div class="body-cols">
               <div>
-                <p>The closing spread pairs a compact three-bar next-quarter flight status forecast (80 % On-Time, 18 % Delayed, 2 % Cancelled / Diverted) with a full-width, searchable January–October 2026 BTS airport hub index covering the 16 busiest U.S. hub airports.</p>
+                <p>Whether you’re comparing home airports or looking for the most reliable connecting hub, the index below lets you explore all 16 major U.S. airports side by side, complete with volume, on-time rate, average delay, cancellations, and recent trends.</p>
               </div>
               <div>
-                <p>Filter live by airport IATA/ICAO code, city, carrier or operational region, sort by 10-month flight volume, OTP %, average arrival delay or cancellation rate, and export the active filtered dataset directly to CSV.</p>
+                <p>Search by airport code, city, or carrier, filter by region, or sort any column to rank the hubs that perform best. When you find the slice you need, export it directly to CSV.</p>
               </div>
             </div>
           </div>
@@ -2937,7 +2944,7 @@
           <div class="page-full" style="margin-top:var(--s-6);margin-bottom:calc(-1 * var(--s-6));padding-top:var(--s-6);padding-bottom:var(--s-6);border-top:1px solid var(--ink);background:var(--paper);position:relative;z-index:2;">
             <div class="controls-row">
               <div>
-                <h3 class="h3-sub">Interactive Hub OTP Index, 16 major U.S. airports (January–October 2026)</h3>
+                <h3 class="h3-sub">Interactive Hub OTP Index, 16 major U.S. airports</h3>
                 <p class="mono-meta num" id="marketCount" aria-live="polite" style="margin-top:4px;">Showing 16 of 16 hubs</p>
               </div>
               <div style="display:flex;flex-wrap:wrap;gap:var(--s-3);align-items:center;">
@@ -2965,7 +2972,8 @@
       <div class="colophon-grid">
         <div class="colophon-col">
           <span class="logotype logotype--footer">
-            <span class="logotype-brand">Thabiso Ndebele</span><span class="logotype-rule"></span><span class="logotype-title">On-Time Performance &amp; Delay Analysis</span><span class="logotype-year">Report</span>
+            <span class="logotype-brand">Thabiso Ndebele</span>
+            <span class="logotype-title">On-Time Performance &amp; Delay Analysis Report</span>
           </span>
           <span class="micro-upper" style="margin-top:var(--s-2);">U.S. BTS Reporting Carrier Analytics</span>
         </div>
@@ -2979,7 +2987,7 @@
         </div>
         <div class="colophon-col">
           <span class="micro-upper">Data Scope</span>
-          <p>Aggregated U.S. BTS Reporting Carrier On-Time Performance dataset for January–October 2026 (10 months) covering 5,922,035 domestic flights (77.6 % on-time, 73.2 min avg late arrival delay ≥15 min) across top carriers (WN, DL, AA, OO, UA, YX, B6) and 16 primary hub airports (ORD, DEN, DFW, ATL, PHX, LAX, CLT, LAS, SEA, MCO, SFO, BOS, DCA, LGA, EWR, DTW).</p>
+          <p>Source: U.S. BTS Reporting Carrier On-Time Performance · January–October 2026 covering 5,922,035 domestic flights (77.6% on-time, 73.2 min avg late arrival delay ≥15 min) across top carriers including Southwest (WN), Delta (DL), American (AA), SkyWest (OO), United (UA), Republic Airways (YX), and JetBlue (B6) and 16 primary hub airports.</p>
         </div>
       </div>
 
@@ -3052,7 +3060,7 @@
           { name: 'American Airlines (AA)', count: 75 },
           { name: 'SkyWest Airlines (OO)', count: 65 },
           { name: 'United Airlines (UA)', count: 63 },
-          { name: 'YX', count: 27 }
+          { name: 'Republic Airways (YX)', count: 27 }
         ],
         status: [
           { name: 'On-Time (<=15m)', count: 313 },
@@ -3145,7 +3153,7 @@
           date: 'Apr 2026',
           short: 'Spring rebound',
           title: 'April stabilizes at 80.5 % OTP with 66.5 min avg late delay',
-          summary: 'Across 597,919 flights, carriers recorded the shortest average late-arrival severity of the entire Jan–Oct period at 66.5 min while maintaining 80.5 % systemwide punctuality.',
+          summary: 'Across 597,919 flights, carriers recorded the shortest average late-arrival severity of the ten-month period at 66.5 min while maintaining 80.5 % systemwide punctuality.',
           why: 'Demonstrated strong baseline schedule integrity between spring-break peaks and summer thunderstorm season.'
         },
         {
@@ -3163,7 +3171,7 @@
           date: 'Jul 2026',
           short: 'July trough',
           title: 'Peak volume (631,970 flights) drives 10-month low of 72.4 % OTP',
-          summary: 'July was both the busiest and most disrupted month of January–October 2026, logging 631,970 domestic flights and the highest average late-arrival duration at 79.3 min.',
+          summary: 'July was both the busiest and most disrupted month of the ten-month period, logging 631,970 domestic flights and the highest average late-arrival duration at 79.3 min.',
           why: 'Near-ceiling fleet utilization left minimal spare aircraft or crew slack to recover from evening weather holds.'
         },
         {
@@ -3388,7 +3396,7 @@
         el('div', { class: 'fig-meta' }, [
           el('span', { class: 'micro-upper', text: opts.fig }),
           el('span', { class: 'fig-text', text: opts.caption }),
-          el('span', { class: 'mono-meta', text: opts.source || 'Source: U.S. BTS Reporting Carrier On-Time Performance · Jan–Oct 2026 (5,922,035 flights)' })
+          el('span', { class: 'mono-meta', text: opts.source || 'Source: U.S. BTS Reporting Carrier On-Time Performance · January–October 2026 (5,922,035 flights)' })
         ]),
         btn
       ]);
@@ -3662,7 +3670,7 @@
 
       const capApi = renderFigureCaption('cap01', {
         fig: 'FIG. 01',
-        caption: 'Unit matrix of 412 sampled U.S. domestic flights representing 5,922,035 Jan–Oct 2026 BTS operations; switch grouping to animate by carrier, delay status or origin hub.',
+        caption: 'Each square represents roughly 14,400 domestic flights (scaled to 412 squares for display). Switch groupings to explore carriers, delay outcomes, or origin hubs.',
         cols: [
           { label: 'Category', num: false },
           { label: 'Flights (n)', num: true },
@@ -3829,7 +3837,7 @@
         'aria-labelledby': 'stackTitle stackDesc'
       });
       svgEl.appendChild(svg('title', { id: 'stackTitle', text: 'Share of total delay minutes by BTS cause' }));
-      svgEl.appendChild(svg('desc', { id: 'stackDesc', text: 'Horizontal 100% stacked bar: Late Aircraft 41%, Carrier 33%, NAS / ATC 21%, Weather 6%, Security 0% across 97,895,645 Jan–Oct 2026 delay minutes.' }));
+      svgEl.appendChild(svg('desc', { id: 'stackDesc', text: 'Horizontal 100% stacked bar: Late Aircraft 41%, Carrier 33%, NAS / ATC 21%, Weather 6%, Security 0% across 97,895,645 delay minutes.' }));
       const gBars = svg('g');
       svgEl.appendChild(gBars);
       const legendDiv = el('div', { class: 'hm-ramp', style: 'margin-top:var(--s-3);', hidden: '' });
@@ -3839,7 +3847,7 @@
 
       renderFigureCaption('cap02a', {
         fig: 'FIG. 02A',
-        caption: 'Proportional breakdown of 97,895,645 Jan–Oct 2026 U.S. domestic delay minutes across the five BTS causal buckets (rounded integer shares).',
+        caption: 'Proportional breakdown of 97,895,645 U.S. domestic delay minutes across the five BTS causal buckets (rounded integer shares).',
         cols: [
           { label: 'BTS Delay Cause', num: false },
           { label: 'Share (%)', num: true },
@@ -3875,7 +3883,7 @@
             'aria-label': `${seg.name}: ${seg.value} percent (${fmt(seg.minutes)} delay minutes)`,
             style: 'cursor:pointer;'
           });
-          const info = { cat: 'BTS delay cause · Jan–Oct 2026', val: `${seg.value} %`, sub: `${seg.name}: ${fmt(seg.minutes)} delay minutes` };
+          const info = { cat: 'BTS delay cause', val: `${seg.value} %`, sub: `${seg.name}: ${fmt(seg.minutes)} delay minutes` };
           r.addEventListener('pointerenter', (e) => tooltipController.show(r, info, e));
           r.addEventListener('pointermove', (e) => tooltipController.show(r, info, e));
           r.addEventListener('pointerleave', tooltipController.hide);
@@ -4014,8 +4022,8 @@
       draw();
       const fig = el('div', { class: 'fig-caption' }, el('div', { class: 'fig-meta' }, [
         el('span', { class: 'micro-upper', text: 'FIG. 02B' }),
-        el('span', { class: 'fig-text', text: 'Top four origin hubs (ORD, DEN, DFW, ATL) flight sample, delay share, and Jan–Oct 2026 average arrival delay; hover rows to highlight Section 01 when grouped by Origin Hub.' }),
-        el('span', { class: 'mono-meta', text: 'Source: U.S. BTS Reporting Carrier On-Time Performance · Jan–Oct 2026 (n = 412 sampled)' })
+        el('span', { class: 'fig-text', text: 'Top four origin hubs (ORD, DEN, DFW, ATL) flight sample, delay share, and average arrival delay; hover rows to highlight Section 01 when grouped by Origin Hub.' }),
+        el('span', { class: 'mono-meta', text: 'Source: U.S. BTS Reporting Carrier On-Time Performance · January–October 2026 (n = 412 sampled)' })
       ]));
       const capHost = document.getElementById('cap02b');
       capHost.innerHTML = '';
@@ -4721,7 +4729,7 @@
 
       renderFigureCaption('cap05', {
         fig: 'FIG. 05',
-        caption: 'Scroll-scrubbed SVG monthly punctuality trajectory across January–October 2026 paired with interactive monthly operational milestones.',
+        caption: 'Scroll-scrubbed SVG monthly punctuality trajectory paired with interactive monthly operational milestones.',
         cols: [
           { label: 'Month (2026)', num: false },
           { label: 'Flights', num: true },
@@ -4832,7 +4840,7 @@
 
       const capApi = renderFigureCaption('cap06', {
         fig: 'FIG. 06',
-        caption: 'Scrollytelling stacked columns (thousands of monthly delay minutes) with toggleable BTS delay causes, absolute/share modes, and hatched 2026e forecast styling.',
+        caption: 'Average monthly delay minutes (in thousands) showing 2019–2025 historical annual averages with 2026e estimate, segmented by BTS delay cause with toggleable drivers and absolute or share views.',
         cols: [
           { label: 'Year', num: false },
           ...series.map(s => ({ label: `${s.label} (k min)`, num: true })),
@@ -4910,14 +4918,13 @@
             const yTop = yScale(acc + val);
             const yBot = yScale(acc);
             const segH = Math.max(0, yBot - yTop);
-            const hi = isSeriesHighlighted(s.key);
             const fill = yr.est
-              ? (hi ? `url(#hatch-vol-${s.key})` : 'url(#hatch-vol-neutral)')
-              : (hi ? s.color : 'var(--neutral-data)');
+              ? `url(#hatch-vol-${s.key})`
+              : s.color;
             colGroup.appendChild(svg('rect', {
               x, y: yTop, width: barW, height: segH,
               fill,
-              stroke: yr.est ? (hi ? s.color : 'var(--neutral-data)') : 'none',
+              stroke: yr.est ? s.color : 'none',
               'stroke-width': yr.est ? 1 : 0
             }));
             acc += val;
@@ -5073,7 +5080,7 @@
 
       const capApi = renderFigureCaption('cap07', {
         fig: 'FIG. 07',
-        caption: 'Interactive 10×8 departure time-block heatmap (average arrival delay in minutes) with weekday sorting, crosshair focus, and threshold slider.',
+        caption: 'Average arrival delay in minutes by departure window and day of week. Sort any column or adjust the threshold slider to isolate peak bottlenecks.',
         cols: [{ label: 'Departure Block', num: false }, ...DATA.exposure.cols.map(c => ({ label: `${c} (min)`, num: true }))],
         getRows: () => getRows().map(r => [r.sector, ...r.vals.map(v => `${v} min`)])
       });
@@ -5247,8 +5254,8 @@
         role: 'group',
         'aria-labelledby': 'waffleTitle waffleDesc'
       });
-      svgEl.appendChild(svg('title', { id: 'waffleTitle', text: '10x10 domestic flight status waffle chart' }));
-      svgEl.appendChild(svg('desc', { id: 'waffleDesc', text: '10 by 10 waffle chart of 100 domestic flights split into on-time, delayed 15+ minutes, and cancelled or diverted.' }));
+      svgEl.appendChild(svg('title', { id: 'waffleTitle', text: 'Domestic flight status waffle chart' }));
+      svgEl.appendChild(svg('desc', { id: 'waffleDesc', text: 'Waffle chart of 100 domestic flights split into on-time, delayed 15+ minutes, and cancelled or diverted.' }));
 
       const defs = svg('defs');
       const pat = svg('pattern', {
@@ -5293,7 +5300,7 @@
 
       const capApi = renderFigureCaption('cap08a', {
         fig: 'FIG. 08A',
-        caption: '10×10 waffle lattice showing On-Time (≤15 min), Delayed (15+ min) and Cancelled / Diverted flights per 100 departures by haul length.',
+        caption: 'Flight outcomes per 100 departures, grouped by haul length: on-time (≤15 min), delayed (>15 min), and cancelled or diverted.',
         cols: [
           { label: 'Haul Distance', num: false },
           { label: 'On-Time ≤15m (%)', num: true },
@@ -5641,7 +5648,7 @@
 
       const capApi = renderFigureCaption('cap09', {
         fig: 'FIG. 09',
-        caption: 'BTS arrival delay (min, y) plotted against departure delay (min, x) across 30 sample flights with live OLS pass-through line.',
+        caption: 'Gate arrival delay compared with departure delay across 30 sampled flights, with a live trend line showing how much delay carries through to arrival.',
         cols: [
           { label: 'Flight', num: false },
           { label: 'Carrier', num: false },
@@ -5751,7 +5758,7 @@
           const sign = ols.slope < 0 ? '−' : '+';
           slopeReadout.textContent = `${sign}${fmt(absSlope, 2)} min per +1 min dep`;
           r2Readout.textContent = `R² ${fmt(ols.r2, 2)}`;
-          if (dynamicSlopeSpan) dynamicSlopeSpan.textContent = `${fmt(absSlope, 1)} min`;
+          if (dynamicSlopeSpan) dynamicSlopeSpan.textContent = `${fmt(absSlope, 2)} minutes`;
         } else {
           slopeReadout.textContent = 'Insufficient flights';
           r2Readout.textContent = 'R² —';
